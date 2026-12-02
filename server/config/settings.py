@@ -3,7 +3,7 @@ import os
 BASE_DIR=Path(__file__).resolve().parent.parent
 SECRET_KEY=os.environ.get('SECRET_KEY','development-only-change-before-hosting-campusflow')
 DEBUG=os.environ.get('DEBUG','1')=='1'
-ALLOWED_HOSTS=os.environ.get('ALLOWED_HOSTS','localhost,127.0.0.1,testserver').split(',')
+ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS', 'localhost,127.0.0.1,10.146.1.186').split(',')
 INSTALLED_APPS=['django.contrib.auth','django.contrib.contenttypes','django.contrib.sessions','django.contrib.staticfiles','core']
 MIDDLEWARE=['django.middleware.security.SecurityMiddleware','django.contrib.sessions.middleware.SessionMiddleware','django.middleware.common.CommonMiddleware','django.middleware.csrf.CsrfViewMiddleware','django.contrib.auth.middleware.AuthenticationMiddleware']
 ROOT_URLCONF='config.urls'
