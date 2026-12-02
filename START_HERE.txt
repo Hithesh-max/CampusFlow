@@ -1,0 +1,15 @@
+CAMPUSFLOW
+
+1. Extract the whole ZIP.
+2. Install Python 3.11+ (with pip).
+3. Double-click start_windows.bat.
+   PowerShell: .\start_windows.bat
+4. Browser: http://127.0.0.1:8000
+5. School code: northstar
+6. Choose a role, then Fill review credentials.
+
+Password for fictional review users: Campus12345!
+Keep the terminal open. First launch needs internet for Python dependencies.
+Node.js is NOT needed to run the bundled frontend.
+
+Read README.md and docs/IMPLEMENTATION_STATUS.md for details.
